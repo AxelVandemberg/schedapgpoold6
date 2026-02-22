@@ -1,0 +1,13 @@
+name	"SchedaGiocatore"
+version	"1.0.0"
+manifest_version	1
+icon	"/icon.svg"
+author	"Axel_Vandemberg"
+description	"Na scheda de merda"
+homepage_url	"https://schedav3.netlify.app/"
+action	
+title	"SchedaGiocatore"
+icon	"/icon.svg"
+popover	"/"
+height	1200
+width	700
